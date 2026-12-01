@@ -114,7 +114,7 @@
           { name: "Khamrah Dukhan", size: "5 ml" },
           { name: "Bade'e Al Oud Honor & Glory", size: "5 ml" }
         ],
-        price: "S/ 46",
+        price: "S/ 49",
         image: "img/combos/combo2.jpeg"
       },
       {
@@ -125,7 +125,7 @@
           { name: "Montblanc Individuel Tonic", size: "10 ml" },
           { name: "Khamrah", size: "10 ml" }
         ],
-        price: "S/ 55",
+        price: "S/ 58",
         image: "img/combos/combo3.jpeg"
       },
       {
