@@ -193,7 +193,7 @@
       .product-content { padding: 12px 10px; }
       .combo-content { padding: 13px 11px; }
       .product-title { font-size: 18px; }
-      .product-desc { font-size: 10px; min-height: 0; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 3; overflow: hidden; }
+      .product-desc { font-size: 10px; line-height: 1.5; min-height: 0; display: block; overflow: visible; }
       .product-order { flex-direction: row; align-items: center; }
       .product-order select { flex: 0 0 74px; width: 74px; padding: 9px 6px; }
       .product-order button { min-width: 0; padding: 10px 7px; }
